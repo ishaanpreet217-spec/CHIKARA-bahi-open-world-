@@ -1,3 +1,6 @@
 # Chikara Bahi: Surya Nagar - Open World Game
-Play free online: https://netlify.app
+# Chikara Bahi: Surya Nagar - Open World Game
+
+Play free online: #https chikara bahi open world game 
+
 
